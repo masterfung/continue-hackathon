@@ -1,0 +1,26 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Go / Citadel (cloned at Docker build time)
+citadel/
+
+# Local data
+user_store.json
+
+# Node
+node_modules/
+.next/
+out/
+
+# OS
+.DS_Store
+*.swp
+
+.playwright-mcp/

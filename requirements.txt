@@ -1,0 +1,22 @@
+# Agent framework
+composio
+composio-openai-agents
+openai-agents
+
+# Server
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# Plivo voice + Pipecat
+plivo>=4.59.0
+pipecat-ai[google,silero]>=0.0.97
+phonenumbers>=8.13.0
+websockets>=13.0
+
+# Gemini LLM (for non-Pipecat fallback)
+google-genai
+
+# Utilities
+requests
+python-dotenv
+loguru>=0.7.0
